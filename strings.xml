@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NutBot</string>
+    <string name="service_desc">Nuts &amp; Bolts game ko khud khelta hai: screen padhta hai, tap karta hai, Next dabata hai aur ad ka Close button dabata hai.</string>
+</resources>
